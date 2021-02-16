@@ -2,7 +2,9 @@ Welcome to the CPP_IO_Data_Project wiki!
 
  * git config --global user.email "yourGitHub@email.com"
  * git config --global user.name "yourGitHubusername"
-<<PUSH>>
+
+
+**PUSH**
 1. create a repo on GitHub
 2. go to the local directory
 3. git init .
@@ -11,7 +13,8 @@ Welcome to the CPP_IO_Data_Project wiki!
 6. git remote add origin [repoURL]
 7. git push -u origin master
 
-<<PULL>>
+
+**PULL**
 1. git clone [repoURL]
 2. git pull origin master
 
