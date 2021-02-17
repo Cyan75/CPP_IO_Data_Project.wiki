@@ -10,7 +10,7 @@ Welcome to the CPP_IO_Data_Project wiki!
 3. git init .
 4. git add .
 5. git commit -m "message"
-6. git remote add origin [repoURL]
+(6. git remote add origin [repoURL]) -> can be skipped for ongoing the project 
 7. git push -u origin master
 
 
